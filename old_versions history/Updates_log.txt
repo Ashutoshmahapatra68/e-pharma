@@ -1,0 +1,15 @@
+>>  PharmaTrack Pro >>> Update History
+
+
+Version 1.0 (Saved as: app_v1.py)
+- Date: Feb 05, 2026
+- Features: basic inventory, simple POS, and sales graph.
+- Problem: Could only sell one item at a time and has minor graph glitches.
+
+
+Version 2.0 (Saved as: app_v2.py)
+- Date: Feb 7, 2026
+- Features: Added PDF Invoice generation and printing
+            Added "Top Selling" charts.
+            Added CSV download for accountant.
+- Problem:  
